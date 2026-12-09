@@ -1,0 +1,6 @@
+{
+  "name": "QuantRegime B3 — Analisador Quantitativo & Alocação de Capital",
+  "description": "Terminal quantitativo interativo para análise de regimes de mercado (Cadeias de Markov), volatilidade condicional, simulação de Monte Carlo e alocação de capital para ações da B3 (KLBN11, CPFE3, CMIG4, BBAS3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
